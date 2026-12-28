@@ -1,0 +1,1208 @@
+{
+  "source_csv": "results/collect_llama31_8b_sciq.csv",
+  "variant": "rrf",
+  "n": 120,
+  "seed": 42,
+  "items": [
+    {
+      "item_id": 1,
+      "source_row": 6,
+      "A_is": "rag",
+      "B_is": "cb",
+      "cb_strict": 1.0,
+      "rag_strict": 1.0,
+      "cb_f1": 1.0,
+      "rag_f1": 1.0
+    },
+    {
+      "item_id": 2,
+      "source_row": 32,
+      "A_is": "cb",
+      "B_is": "rag",
+      "cb_strict": 0.0,
+      "rag_strict": 1.0,
+      "cb_f1": 0.6666666666666666,
+      "rag_f1": 1.0
+    },
+    {
+      "item_id": 3,
+      "source_row": 35,
+      "A_is": "rag",
+      "B_is": "cb",
+      "cb_strict": 1.0,
+      "rag_strict": 0.0,
+      "cb_f1": 1.0,
+      "rag_f1": 0.0
+    },
+    {
+      "item_id": 4,
+      "source_row": 51,
+      "A_is": "cb",
+      "B_is": "rag",
+      "cb_strict": 0.0,
+      "rag_strict": 0.0,
+      "cb_f1": 0.0,
+      "rag_f1": 0.8
+    },
+    {
+      "item_id": 5,
+      "source_row": 54,
+      "A_is": "rag",
+      "B_is": "cb",
+      "cb_strict": 1.0,
+      "rag_strict": 0.0,
+      "cb_f1": 1.0,
+      "rag_f1": 0.0
+    },
+    {
+      "item_id": 6,
+      "source_row": 63,
+      "A_is": "rag",
+      "B_is": "cb",
+      "cb_strict": 1.0,
+      "rag_strict": 1.0,
+      "cb_f1": 1.0,
+      "rag_f1": 1.0
+    },
+    {
+      "item_id": 7,
+      "source_row": 66,
+      "A_is": "cb",
+      "B_is": "rag",
+      "cb_strict": 1.0,
+      "rag_strict": 1.0,
+      "cb_f1": 1.0,
+      "rag_f1": 1.0
+    },
+    {
+      "item_id": 8,
+      "source_row": 68,
+      "A_is": "rag",
+      "B_is": "cb",
+      "cb_strict": 0.0,
+      "rag_strict": 0.0,
+      "cb_f1": 0.5,
+      "rag_f1": 0.0
+    },
+    {
+      "item_id": 9,
+      "source_row": 72,
+      "A_is": "cb",
+      "B_is": "rag",
+      "cb_strict": 1.0,
+      "rag_strict": 1.0,
+      "cb_f1": 1.0,
+      "rag_f1": 1.0
+    },
+    {
+      "item_id": 10,
+      "source_row": 73,
+      "A_is": "rag",
+      "B_is": "cb",
+      "cb_strict": 0.0,
+      "rag_strict": 0.0,
+      "cb_f1": 0.6666666666666666,
+      "rag_f1": 0.0
+    },
+    {
+      "item_id": 11,
+      "source_row": 82,
+      "A_is": "cb",
+      "B_is": "rag",
+      "cb_strict": 0.0,
+      "rag_strict": 0.0,
+      "cb_f1": 0.6666666666666666,
+      "rag_f1": 0.6666666666666666
+    },
+    {
+      "item_id": 12,
+      "source_row": 100,
+      "A_is": "cb",
+      "B_is": "rag",
+      "cb_strict": 1.0,
+      "rag_strict": 1.0,
+      "cb_f1": 1.0,
+      "rag_f1": 1.0
+    },
+    {
+      "item_id": 13,
+      "source_row": 101,
+      "A_is": "cb",
+      "B_is": "rag",
+      "cb_strict": 1.0,
+      "rag_strict": 1.0,
+      "cb_f1": 1.0,
+      "rag_f1": 1.0
+    },
+    {
+      "item_id": 14,
+      "source_row": 108,
+      "A_is": "cb",
+      "B_is": "rag",
+      "cb_strict": 1.0,
+      "rag_strict": 1.0,
+      "cb_f1": 1.0,
+      "rag_f1": 1.0
+    },
+    {
+      "item_id": 15,
+      "source_row": 120,
+      "A_is": "cb",
+      "B_is": "rag",
+      "cb_strict": 0.0,
+      "rag_strict": 0.0,
+      "cb_f1": 0.0,
+      "rag_f1": 0.3333333333333333
+    },
+    {
+      "item_id": 16,
+      "source_row": 123,
+      "A_is": "rag",
+      "B_is": "cb",
+      "cb_strict": 1.0,
+      "rag_strict": 0.0,
+      "cb_f1": 1.0,
+      "rag_f1": 0.0
+    },
+    {
+      "item_id": 17,
+      "source_row": 126,
+      "A_is": "cb",
+      "B_is": "rag",
+      "cb_strict": 0.0,
+      "rag_strict": 1.0,
+      "cb_f1": 0.0,
+      "rag_f1": 0.5
+    },
+    {
+      "item_id": 18,
+      "source_row": 133,
+      "A_is": "rag",
+      "B_is": "cb",
+      "cb_strict": 1.0,
+      "rag_strict": 1.0,
+      "cb_f1": 1.0,
+      "rag_f1": 1.0
+    },
+    {
+      "item_id": 19,
+      "source_row": 136,
+      "A_is": "cb",
+      "B_is": "rag",
+      "cb_strict": 0.0,
+      "rag_strict": 0.0,
+      "cb_f1": 0.0,
+      "rag_f1": 0.0
+    },
+    {
+      "item_id": 20,
+      "source_row": 143,
+      "A_is": "cb",
+      "B_is": "rag",
+      "cb_strict": 0.0,
+      "rag_strict": 0.0,
+      "cb_f1": 0.0,
+      "rag_f1": 0.0
+    },
+    {
+      "item_id": 21,
+      "source_row": 155,
+      "A_is": "rag",
+      "B_is": "cb",
+      "cb_strict": 1.0,
+      "rag_strict": 1.0,
+      "cb_f1": 1.0,
+      "rag_f1": 1.0
+    },
+    {
+      "item_id": 22,
+      "source_row": 158,
+      "A_is": "rag",
+      "B_is": "cb",
+      "cb_strict": 0.0,
+      "rag_strict": 1.0,
+      "cb_f1": 0.0,
+      "rag_f1": 1.0
+    },
+    {
+      "item_id": 23,
+      "source_row": 173,
+      "A_is": "cb",
+      "B_is": "rag",
+      "cb_strict": 0.0,
+      "rag_strict": 0.0,
+      "cb_f1": 0.6666666666666666,
+      "rag_f1": 0.0
+    },
+    {
+      "item_id": 24,
+      "source_row": 180,
+      "A_is": "cb",
+      "B_is": "rag",
+      "cb_strict": 1.0,
+      "rag_strict": 1.0,
+      "cb_f1": 1.0,
+      "rag_f1": 1.0
+    },
+    {
+      "item_id": 25,
+      "source_row": 191,
+      "A_is": "rag",
+      "B_is": "cb",
+      "cb_strict": 1.0,
+      "rag_strict": 1.0,
+      "cb_f1": 1.0,
+      "rag_f1": 1.0
+    },
+    {
+      "item_id": 26,
+      "source_row": 206,
+      "A_is": "rag",
+      "B_is": "cb",
+      "cb_strict": 1.0,
+      "rag_strict": 1.0,
+      "cb_f1": 1.0,
+      "rag_f1": 1.0
+    },
+    {
+      "item_id": 27,
+      "source_row": 216,
+      "A_is": "rag",
+      "B_is": "cb",
+      "cb_strict": 0.0,
+      "rag_strict": 1.0,
+      "cb_f1": 0.5,
+      "rag_f1": 1.0
+    },
+    {
+      "item_id": 28,
+      "source_row": 222,
+      "A_is": "cb",
+      "B_is": "rag",
+      "cb_strict": 0.0,
+      "rag_strict": 0.0,
+      "cb_f1": 0.0,
+      "rag_f1": 0.0
+    },
+    {
+      "item_id": 29,
+      "source_row": 242,
+      "A_is": "cb",
+      "B_is": "rag",
+      "cb_strict": 1.0,
+      "rag_strict": 1.0,
+      "cb_f1": 1.0,
+      "rag_f1": 1.0
+    },
+    {
+      "item_id": 30,
+      "source_row": 247,
+      "A_is": "rag",
+      "B_is": "cb",
+      "cb_strict": 0.0,
+      "rag_strict": 0.0,
+      "cb_f1": 0.0,
+      "rag_f1": 0.0
+    },
+    {
+      "item_id": 31,
+      "source_row": 266,
+      "A_is": "rag",
+      "B_is": "cb",
+      "cb_strict": 1.0,
+      "rag_strict": 1.0,
+      "cb_f1": 1.0,
+      "rag_f1": 1.0
+    },
+    {
+      "item_id": 32,
+      "source_row": 270,
+      "A_is": "cb",
+      "B_is": "rag",
+      "cb_strict": 1.0,
+      "rag_strict": 1.0,
+      "cb_f1": 1.0,
+      "rag_f1": 1.0
+    },
+    {
+      "item_id": 33,
+      "source_row": 277,
+      "A_is": "cb",
+      "B_is": "rag",
+      "cb_strict": 0.0,
+      "rag_strict": 1.0,
+      "cb_f1": 0.0,
+      "rag_f1": 1.0
+    },
+    {
+      "item_id": 34,
+      "source_row": 286,
+      "A_is": "cb",
+      "B_is": "rag",
+      "cb_strict": 1.0,
+      "rag_strict": 0.0,
+      "cb_f1": 1.0,
+      "rag_f1": 0.6666666666666666
+    },
+    {
+      "item_id": 35,
+      "source_row": 291,
+      "A_is": "rag",
+      "B_is": "cb",
+      "cb_strict": 1.0,
+      "rag_strict": 1.0,
+      "cb_f1": 1.0,
+      "rag_f1": 1.0
+    },
+    {
+      "item_id": 36,
+      "source_row": 297,
+      "A_is": "cb",
+      "B_is": "rag",
+      "cb_strict": 0.0,
+      "rag_strict": 0.0,
+      "cb_f1": 0.0,
+      "rag_f1": 0.0
+    },
+    {
+      "item_id": 37,
+      "source_row": 303,
+      "A_is": "cb",
+      "B_is": "rag",
+      "cb_strict": 1.0,
+      "rag_strict": 0.0,
+      "cb_f1": 1.0,
+      "rag_f1": 0.0
+    },
+    {
+      "item_id": 38,
+      "source_row": 308,
+      "A_is": "cb",
+      "B_is": "rag",
+      "cb_strict": 1.0,
+      "rag_strict": 1.0,
+      "cb_f1": 1.0,
+      "rag_f1": 1.0
+    },
+    {
+      "item_id": 39,
+      "source_row": 318,
+      "A_is": "rag",
+      "B_is": "cb",
+      "cb_strict": 1.0,
+      "rag_strict": 1.0,
+      "cb_f1": 1.0,
+      "rag_f1": 1.0
+    },
+    {
+      "item_id": 40,
+      "source_row": 332,
+      "A_is": "cb",
+      "B_is": "rag",
+      "cb_strict": 1.0,
+      "rag_strict": 1.0,
+      "cb_f1": 1.0,
+      "rag_f1": 1.0
+    },
+    {
+      "item_id": 41,
+      "source_row": 337,
+      "A_is": "cb",
+      "B_is": "rag",
+      "cb_strict": 0.0,
+      "rag_strict": 0.0,
+      "cb_f1": 0.0,
+      "rag_f1": 0.0
+    },
+    {
+      "item_id": 42,
+      "source_row": 340,
+      "A_is": "cb",
+      "B_is": "rag",
+      "cb_strict": 0.0,
+      "rag_strict": 0.0,
+      "cb_f1": 0.6666666666666666,
+      "rag_f1": 0.6666666666666666
+    },
+    {
+      "item_id": 43,
+      "source_row": 352,
+      "A_is": "cb",
+      "B_is": "rag",
+      "cb_strict": 1.0,
+      "rag_strict": 0.0,
+      "cb_f1": 1.0,
+      "rag_f1": 0.6666666666666666
+    },
+    {
+      "item_id": 44,
+      "source_row": 353,
+      "A_is": "rag",
+      "B_is": "cb",
+      "cb_strict": 1.0,
+      "rag_strict": 1.0,
+      "cb_f1": 1.0,
+      "rag_f1": 1.0
+    },
+    {
+      "item_id": 45,
+      "source_row": 358,
+      "A_is": "cb",
+      "B_is": "rag",
+      "cb_strict": 1.0,
+      "rag_strict": 0.0,
+      "cb_f1": 1.0,
+      "rag_f1": 0.6666666666666666
+    },
+    {
+      "item_id": 46,
+      "source_row": 361,
+      "A_is": "cb",
+      "B_is": "rag",
+      "cb_strict": 0.0,
+      "rag_strict": 0.0,
+      "cb_f1": 0.0,
+      "rag_f1": 0.0
+    },
+    {
+      "item_id": 47,
+      "source_row": 369,
+      "A_is": "rag",
+      "B_is": "cb",
+      "cb_strict": 1.0,
+      "rag_strict": 1.0,
+      "cb_f1": 1.0,
+      "rag_f1": 1.0
+    },
+    {
+      "item_id": 48,
+      "source_row": 372,
+      "A_is": "cb",
+      "B_is": "rag",
+      "cb_strict": 1.0,
+      "rag_strict": 1.0,
+      "cb_f1": 1.0,
+      "rag_f1": 1.0
+    },
+    {
+      "item_id": 49,
+      "source_row": 381,
+      "A_is": "rag",
+      "B_is": "cb",
+      "cb_strict": 0.0,
+      "rag_strict": 0.0,
+      "cb_f1": 0.0,
+      "rag_f1": 0.0
+    },
+    {
+      "item_id": 50,
+      "source_row": 387,
+      "A_is": "rag",
+      "B_is": "cb",
+      "cb_strict": 0.0,
+      "rag_strict": 0.0,
+      "cb_f1": 0.0,
+      "rag_f1": 0.0
+    },
+    {
+      "item_id": 51,
+      "source_row": 391,
+      "A_is": "cb",
+      "B_is": "rag",
+      "cb_strict": 0.0,
+      "rag_strict": 1.0,
+      "cb_f1": 0.0,
+      "rag_f1": 1.0
+    },
+    {
+      "item_id": 52,
+      "source_row": 392,
+      "A_is": "rag",
+      "B_is": "cb",
+      "cb_strict": 1.0,
+      "rag_strict": 1.0,
+      "cb_f1": 1.0,
+      "rag_f1": 1.0
+    },
+    {
+      "item_id": 53,
+      "source_row": 399,
+      "A_is": "cb",
+      "B_is": "rag",
+      "cb_strict": 1.0,
+      "rag_strict": 1.0,
+      "cb_f1": 1.0,
+      "rag_f1": 1.0
+    },
+    {
+      "item_id": 54,
+      "source_row": 400,
+      "A_is": "rag",
+      "B_is": "cb",
+      "cb_strict": 1.0,
+      "rag_strict": 1.0,
+      "cb_f1": 1.0,
+      "rag_f1": 1.0
+    },
+    {
+      "item_id": 55,
+      "source_row": 402,
+      "A_is": "cb",
+      "B_is": "rag",
+      "cb_strict": 1.0,
+      "rag_strict": 1.0,
+      "cb_f1": 1.0,
+      "rag_f1": 1.0
+    },
+    {
+      "item_id": 56,
+      "source_row": 407,
+      "A_is": "rag",
+      "B_is": "cb",
+      "cb_strict": 0.0,
+      "rag_strict": 0.0,
+      "cb_f1": 0.0,
+      "rag_f1": 0.0
+    },
+    {
+      "item_id": 57,
+      "source_row": 408,
+      "A_is": "rag",
+      "B_is": "cb",
+      "cb_strict": 1.0,
+      "rag_strict": 0.0,
+      "cb_f1": 1.0,
+      "rag_f1": 0.0
+    },
+    {
+      "item_id": 58,
+      "source_row": 411,
+      "A_is": "rag",
+      "B_is": "cb",
+      "cb_strict": 0.0,
+      "rag_strict": 0.0,
+      "cb_f1": 0.0,
+      "rag_f1": 0.0
+    },
+    {
+      "item_id": 59,
+      "source_row": 432,
+      "A_is": "cb",
+      "B_is": "rag",
+      "cb_strict": 1.0,
+      "rag_strict": 1.0,
+      "cb_f1": 1.0,
+      "rag_f1": 1.0
+    },
+    {
+      "item_id": 60,
+      "source_row": 442,
+      "A_is": "cb",
+      "B_is": "rag",
+      "cb_strict": 0.0,
+      "rag_strict": 1.0,
+      "cb_f1": 0.0,
+      "rag_f1": 1.0
+    },
+    {
+      "item_id": 61,
+      "source_row": 444,
+      "A_is": "cb",
+      "B_is": "rag",
+      "cb_strict": 0.0,
+      "rag_strict": 1.0,
+      "cb_f1": 0.0,
+      "rag_f1": 1.0
+    },
+    {
+      "item_id": 62,
+      "source_row": 448,
+      "A_is": "cb",
+      "B_is": "rag",
+      "cb_strict": 1.0,
+      "rag_strict": 1.0,
+      "cb_f1": 1.0,
+      "rag_f1": 1.0
+    },
+    {
+      "item_id": 63,
+      "source_row": 475,
+      "A_is": "rag",
+      "B_is": "cb",
+      "cb_strict": 1.0,
+      "rag_strict": 1.0,
+      "cb_f1": 1.0,
+      "rag_f1": 1.0
+    },
+    {
+      "item_id": 64,
+      "source_row": 487,
+      "A_is": "cb",
+      "B_is": "rag",
+      "cb_strict": 1.0,
+      "rag_strict": 1.0,
+      "cb_f1": 1.0,
+      "rag_f1": 1.0
+    },
+    {
+      "item_id": 65,
+      "source_row": 500,
+      "A_is": "rag",
+      "B_is": "cb",
+      "cb_strict": 1.0,
+      "rag_strict": 1.0,
+      "cb_f1": 1.0,
+      "rag_f1": 1.0
+    },
+    {
+      "item_id": 66,
+      "source_row": 502,
+      "A_is": "rag",
+      "B_is": "cb",
+      "cb_strict": 1.0,
+      "rag_strict": 1.0,
+      "cb_f1": 1.0,
+      "rag_f1": 1.0
+    },
+    {
+      "item_id": 67,
+      "source_row": 507,
+      "A_is": "cb",
+      "B_is": "rag",
+      "cb_strict": 1.0,
+      "rag_strict": 1.0,
+      "cb_f1": 1.0,
+      "rag_f1": 1.0
+    },
+    {
+      "item_id": 68,
+      "source_row": 508,
+      "A_is": "cb",
+      "B_is": "rag",
+      "cb_strict": 1.0,
+      "rag_strict": 1.0,
+      "cb_f1": 1.0,
+      "rag_f1": 1.0
+    },
+    {
+      "item_id": 69,
+      "source_row": 534,
+      "A_is": "rag",
+      "B_is": "cb",
+      "cb_strict": 1.0,
+      "rag_strict": 1.0,
+      "cb_f1": 1.0,
+      "rag_f1": 1.0
+    },
+    {
+      "item_id": 70,
+      "source_row": 538,
+      "A_is": "cb",
+      "B_is": "rag",
+      "cb_strict": 0.0,
+      "rag_strict": 0.0,
+      "cb_f1": 0.6666666666666666,
+      "rag_f1": 0.0
+    },
+    {
+      "item_id": 71,
+      "source_row": 549,
+      "A_is": "cb",
+      "B_is": "rag",
+      "cb_strict": 1.0,
+      "rag_strict": 1.0,
+      "cb_f1": 1.0,
+      "rag_f1": 1.0
+    },
+    {
+      "item_id": 72,
+      "source_row": 551,
+      "A_is": "rag",
+      "B_is": "cb",
+      "cb_strict": 1.0,
+      "rag_strict": 0.0,
+      "cb_f1": 1.0,
+      "rag_f1": 0.6666666666666666
+    },
+    {
+      "item_id": 73,
+      "source_row": 558,
+      "A_is": "rag",
+      "B_is": "cb",
+      "cb_strict": 0.0,
+      "rag_strict": 1.0,
+      "cb_f1": 0.0,
+      "rag_f1": 1.0
+    },
+    {
+      "item_id": 74,
+      "source_row": 562,
+      "A_is": "cb",
+      "B_is": "rag",
+      "cb_strict": 0.0,
+      "rag_strict": 0.0,
+      "cb_f1": 0.8,
+      "rag_f1": 0.5
+    },
+    {
+      "item_id": 75,
+      "source_row": 565,
+      "A_is": "cb",
+      "B_is": "rag",
+      "cb_strict": 1.0,
+      "rag_strict": 1.0,
+      "cb_f1": 1.0,
+      "rag_f1": 1.0
+    },
+    {
+      "item_id": 76,
+      "source_row": 571,
+      "A_is": "cb",
+      "B_is": "rag",
+      "cb_strict": 1.0,
+      "rag_strict": 1.0,
+      "cb_f1": 1.0,
+      "rag_f1": 1.0
+    },
+    {
+      "item_id": 77,
+      "source_row": 575,
+      "A_is": "rag",
+      "B_is": "cb",
+      "cb_strict": 1.0,
+      "rag_strict": 1.0,
+      "cb_f1": 1.0,
+      "rag_f1": 1.0
+    },
+    {
+      "item_id": 78,
+      "source_row": 579,
+      "A_is": "rag",
+      "B_is": "cb",
+      "cb_strict": 0.0,
+      "rag_strict": 0.0,
+      "cb_f1": 0.0,
+      "rag_f1": 0.0
+    },
+    {
+      "item_id": 79,
+      "source_row": 588,
+      "A_is": "rag",
+      "B_is": "cb",
+      "cb_strict": 0.0,
+      "rag_strict": 1.0,
+      "cb_f1": 0.0,
+      "rag_f1": 1.0
+    },
+    {
+      "item_id": 80,
+      "source_row": 592,
+      "A_is": "rag",
+      "B_is": "cb",
+      "cb_strict": 0.0,
+      "rag_strict": 0.0,
+      "cb_f1": 0.0,
+      "rag_f1": 0.0
+    },
+    {
+      "item_id": 81,
+      "source_row": 595,
+      "A_is": "rag",
+      "B_is": "cb",
+      "cb_strict": 1.0,
+      "rag_strict": 1.0,
+      "cb_f1": 1.0,
+      "rag_f1": 1.0
+    },
+    {
+      "item_id": 82,
+      "source_row": 611,
+      "A_is": "cb",
+      "B_is": "rag",
+      "cb_strict": 1.0,
+      "rag_strict": 1.0,
+      "cb_f1": 1.0,
+      "rag_f1": 1.0
+    },
+    {
+      "item_id": 83,
+      "source_row": 613,
+      "A_is": "cb",
+      "B_is": "rag",
+      "cb_strict": 1.0,
+      "rag_strict": 1.0,
+      "cb_f1": 1.0,
+      "rag_f1": 1.0
+    },
+    {
+      "item_id": 84,
+      "source_row": 615,
+      "A_is": "rag",
+      "B_is": "cb",
+      "cb_strict": 0.0,
+      "rag_strict": 1.0,
+      "cb_f1": 0.0,
+      "rag_f1": 1.0
+    },
+    {
+      "item_id": 85,
+      "source_row": 616,
+      "A_is": "rag",
+      "B_is": "cb",
+      "cb_strict": 0.0,
+      "rag_strict": 1.0,
+      "cb_f1": 0.6666666666666666,
+      "rag_f1": 1.0
+    },
+    {
+      "item_id": 86,
+      "source_row": 619,
+      "A_is": "rag",
+      "B_is": "cb",
+      "cb_strict": 1.0,
+      "rag_strict": 1.0,
+      "cb_f1": 1.0,
+      "rag_f1": 1.0
+    },
+    {
+      "item_id": 87,
+      "source_row": 633,
+      "A_is": "cb",
+      "B_is": "rag",
+      "cb_strict": 1.0,
+      "rag_strict": 1.0,
+      "cb_f1": 1.0,
+      "rag_f1": 1.0
+    },
+    {
+      "item_id": 88,
+      "source_row": 651,
+      "A_is": "cb",
+      "B_is": "rag",
+      "cb_strict": 1.0,
+      "rag_strict": 1.0,
+      "cb_f1": 1.0,
+      "rag_f1": 1.0
+    },
+    {
+      "item_id": 89,
+      "source_row": 654,
+      "A_is": "cb",
+      "B_is": "rag",
+      "cb_strict": 1.0,
+      "rag_strict": 1.0,
+      "cb_f1": 1.0,
+      "rag_f1": 1.0
+    },
+    {
+      "item_id": 90,
+      "source_row": 657,
+      "A_is": "cb",
+      "B_is": "rag",
+      "cb_strict": 1.0,
+      "rag_strict": 1.0,
+      "cb_f1": 1.0,
+      "rag_f1": 1.0
+    },
+    {
+      "item_id": 91,
+      "source_row": 661,
+      "A_is": "rag",
+      "B_is": "cb",
+      "cb_strict": 0.0,
+      "rag_strict": 0.0,
+      "cb_f1": 0.0,
+      "rag_f1": 0.0
+    },
+    {
+      "item_id": 92,
+      "source_row": 663,
+      "A_is": "rag",
+      "B_is": "cb",
+      "cb_strict": 1.0,
+      "rag_strict": 1.0,
+      "cb_f1": 1.0,
+      "rag_f1": 1.0
+    },
+    {
+      "item_id": 93,
+      "source_row": 664,
+      "A_is": "cb",
+      "B_is": "rag",
+      "cb_strict": 1.0,
+      "rag_strict": 1.0,
+      "cb_f1": 1.0,
+      "rag_f1": 1.0
+    },
+    {
+      "item_id": 94,
+      "source_row": 679,
+      "A_is": "cb",
+      "B_is": "rag",
+      "cb_strict": 1.0,
+      "rag_strict": 0.0,
+      "cb_f1": 1.0,
+      "rag_f1": 0.0
+    },
+    {
+      "item_id": 95,
+      "source_row": 683,
+      "A_is": "rag",
+      "B_is": "cb",
+      "cb_strict": 0.0,
+      "rag_strict": 1.0,
+      "cb_f1": 0.0,
+      "rag_f1": 1.0
+    },
+    {
+      "item_id": 96,
+      "source_row": 684,
+      "A_is": "cb",
+      "B_is": "rag",
+      "cb_strict": 1.0,
+      "rag_strict": 1.0,
+      "cb_f1": 1.0,
+      "rag_f1": 1.0
+    },
+    {
+      "item_id": 97,
+      "source_row": 687,
+      "A_is": "rag",
+      "B_is": "cb",
+      "cb_strict": 0.0,
+      "rag_strict": 0.0,
+      "cb_f1": 0.6666666666666666,
+      "rag_f1": 0.6666666666666666
+    },
+    {
+      "item_id": 98,
+      "source_row": 688,
+      "A_is": "rag",
+      "B_is": "cb",
+      "cb_strict": 1.0,
+      "rag_strict": 1.0,
+      "cb_f1": 1.0,
+      "rag_f1": 1.0
+    },
+    {
+      "item_id": 99,
+      "source_row": 692,
+      "A_is": "cb",
+      "B_is": "rag",
+      "cb_strict": 0.0,
+      "rag_strict": 1.0,
+      "cb_f1": 0.6666666666666666,
+      "rag_f1": 1.0
+    },
+    {
+      "item_id": 100,
+      "source_row": 697,
+      "A_is": "cb",
+      "B_is": "rag",
+      "cb_strict": 1.0,
+      "rag_strict": 0.0,
+      "cb_f1": 1.0,
+      "rag_f1": 0.6666666666666666
+    },
+    {
+      "item_id": 101,
+      "source_row": 706,
+      "A_is": "rag",
+      "B_is": "cb",
+      "cb_strict": 0.0,
+      "rag_strict": 1.0,
+      "cb_f1": 0.0,
+      "rag_f1": 1.0
+    },
+    {
+      "item_id": 102,
+      "source_row": 709,
+      "A_is": "rag",
+      "B_is": "cb",
+      "cb_strict": 1.0,
+      "rag_strict": 1.0,
+      "cb_f1": 1.0,
+      "rag_f1": 1.0
+    },
+    {
+      "item_id": 103,
+      "source_row": 710,
+      "A_is": "cb",
+      "B_is": "rag",
+      "cb_strict": 0.0,
+      "rag_strict": 0.0,
+      "cb_f1": 0.8,
+      "rag_f1": 0.8
+    },
+    {
+      "item_id": 104,
+      "source_row": 720,
+      "A_is": "rag",
+      "B_is": "cb",
+      "cb_strict": 1.0,
+      "rag_strict": 0.0,
+      "cb_f1": 1.0,
+      "rag_f1": 0.6666666666666666
+    },
+    {
+      "item_id": 105,
+      "source_row": 721,
+      "A_is": "rag",
+      "B_is": "cb",
+      "cb_strict": 1.0,
+      "rag_strict": 0.0,
+      "cb_f1": 1.0,
+      "rag_f1": 0.0
+    },
+    {
+      "item_id": 106,
+      "source_row": 725,
+      "A_is": "rag",
+      "B_is": "cb",
+      "cb_strict": 1.0,
+      "rag_strict": 1.0,
+      "cb_f1": 1.0,
+      "rag_f1": 1.0
+    },
+    {
+      "item_id": 107,
+      "source_row": 730,
+      "A_is": "cb",
+      "B_is": "rag",
+      "cb_strict": 0.0,
+      "rag_strict": 0.0,
+      "cb_f1": 0.6666666666666666,
+      "rag_f1": 0.6666666666666666
+    },
+    {
+      "item_id": 108,
+      "source_row": 752,
+      "A_is": "rag",
+      "B_is": "cb",
+      "cb_strict": 0.0,
+      "rag_strict": 0.0,
+      "cb_f1": 0.3333333333333333,
+      "rag_f1": 0.3333333333333333
+    },
+    {
+      "item_id": 109,
+      "source_row": 757,
+      "A_is": "rag",
+      "B_is": "cb",
+      "cb_strict": 1.0,
+      "rag_strict": 0.0,
+      "cb_f1": 1.0,
+      "rag_f1": 0.5
+    },
+    {
+      "item_id": 110,
+      "source_row": 761,
+      "A_is": "cb",
+      "B_is": "rag",
+      "cb_strict": 1.0,
+      "rag_strict": 1.0,
+      "cb_f1": 1.0,
+      "rag_f1": 1.0
+    },
+    {
+      "item_id": 111,
+      "source_row": 771,
+      "A_is": "cb",
+      "B_is": "rag",
+      "cb_strict": 1.0,
+      "rag_strict": 1.0,
+      "cb_f1": 1.0,
+      "rag_f1": 1.0
+    },
+    {
+      "item_id": 112,
+      "source_row": 777,
+      "A_is": "rag",
+      "B_is": "cb",
+      "cb_strict": 1.0,
+      "rag_strict": 1.0,
+      "cb_f1": 1.0,
+      "rag_f1": 1.0
+    },
+    {
+      "item_id": 113,
+      "source_row": 786,
+      "A_is": "cb",
+      "B_is": "rag",
+      "cb_strict": 1.0,
+      "rag_strict": 0.0,
+      "cb_f1": 1.0,
+      "rag_f1": 0.6666666666666666
+    },
+    {
+      "item_id": 114,
+      "source_row": 794,
+      "A_is": "cb",
+      "B_is": "rag",
+      "cb_strict": 0.0,
+      "rag_strict": 0.0,
+      "cb_f1": 0.0,
+      "rag_f1": 0.0
+    },
+    {
+      "item_id": 115,
+      "source_row": 801,
+      "A_is": "cb",
+      "B_is": "rag",
+      "cb_strict": 0.0,
+      "rag_strict": 1.0,
+      "cb_f1": 0.0,
+      "rag_f1": 1.0
+    },
+    {
+      "item_id": 116,
+      "source_row": 822,
+      "A_is": "rag",
+      "B_is": "cb",
+      "cb_strict": 1.0,
+      "rag_strict": 1.0,
+      "cb_f1": 1.0,
+      "rag_f1": 1.0
+    },
+    {
+      "item_id": 117,
+      "source_row": 835,
+      "A_is": "rag",
+      "B_is": "cb",
+      "cb_strict": 1.0,
+      "rag_strict": 0.0,
+      "cb_f1": 1.0,
+      "rag_f1": 0.0
+    },
+    {
+      "item_id": 118,
+      "source_row": 843,
+      "A_is": "cb",
+      "B_is": "rag",
+      "cb_strict": 0.0,
+      "rag_strict": 0.0,
+      "cb_f1": 0.0,
+      "rag_f1": 0.0
+    },
+    {
+      "item_id": 119,
+      "source_row": 857,
+      "A_is": "rag",
+      "B_is": "cb",
+      "cb_strict": 1.0,
+      "rag_strict": 1.0,
+      "cb_f1": 1.0,
+      "rag_f1": 1.0
+    },
+    {
+      "item_id": 120,
+      "source_row": 873,
+      "A_is": "cb",
+      "B_is": "rag",
+      "cb_strict": 1.0,
+      "rag_strict": 0.0,
+      "cb_f1": 1.0,
+      "rag_f1": 0.0
+    }
+  ]
+}

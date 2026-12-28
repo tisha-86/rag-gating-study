@@ -1,0 +1,36 @@
+================================================================
+Blinded Two-Rater Human Evaluation Report
+Model: LLaMA-3.1-8B (QLoRA fine-tuned) | Benchmark: SciQ
+Sample: N = 120 randomly sampled pairs (240 answers) | Variant: RRF
+Rater 1: rater1_completed.csv | Rater 2: rater2_completed.csv
+================================================================
+
+1. Inter-Annotator Agreement (pooled across 240 rated answers):
+   - Scientific Correctness : 92.5% raw agreement | Cohen's kappa = 0.762 (Substantial)
+   - Factual Hallucination  : 87.9% raw agreement | Cohen's kappa = 0.527 (Moderate)
+
+2. Unblinded Human Accuracy (LLaMA-3.1-8B SciQ, N = 120):
+   - Closed-Book : 81.7% mean (77.5% unanimous; R1 = 83.3%, R2 = 80.0%)
+   - RAG (RRF)   : 79.2% mean (75.8% unanimous; R1 = 80.0%, R2 = 78.3%)
+   - Delta (RRF - CB): -2.5 pts mean (paired bootstrap p = 0.529)
+                       -1.7 pts unanimous (paired bootstrap p = 0.748)
+
+3. Unblinded Human Hallucination Rate (N = 120):
+   - Closed-Book : 14.2% mean (34/240 ratings; 7.5% unanimous)
+   - RAG (RRF)   : 15.4% mean (37/240 ratings; 10.0% unanimous)
+   - Delta (RRF - CB): +1.2 pts mean (exact +1.25 pts, p = 0.737)
+                       +2.5 pts unanimous
+
+4. Automatic Metric Audit (on the same 120-item subset):
+   - Strict EM  : CB = 62.5%, RRF = 61.7% (delta = -0.8 pts)
+   - Token F1   : CB = 70.5%, RRF = 70.1% (delta = -0.4 pts)
+   - Strict EM vs. Unanimous Human Correctness:
+       Agreement       = 83.8% | Cohen's kappa = 0.627
+       False positives =  0.8% (2/240)
+       False negatives = 15.4% (symmetric: 15.0% CB vs. 15.8% RRF)
+
+5. Hit/Miss & Context Derailment Verification (Unanimous Human Correctness):
+   - On Retrieval Hits   (n = 84): CB = 82.1% -> RRF = 90.5% (+8.3 pts)
+   - On Retrieval Misses (n = 36): CB = 66.7% -> RRF = 41.7% (-25.0 pts)
+   - Human-Verified Derailment on Misses (CB unanimously right, RRF not):
+       11 / 24 = 45.8% (matches automated 45.0% derailment rate!)
